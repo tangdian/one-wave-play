@@ -6,21 +6,12 @@
     <meta name="theme-color" content="#101c31" />
     <title>One Wave • Frost Mage</title>
     <link rel="icon" href="./assets/hat-xJIDwBkZ.svg" />
-    <script type="module" crossorigin src="./assets/index-QCB4dCWw.js"></script>
+    <script type="module" crossorigin src="./assets/index-TS3hzEv6.js"></script>
   </head>
   <body>
     <canvas id="view"></canvas>
     <canvas id="plates"></canvas>
-    <div id="overlay" hidden></div>
-    <div id="patience" class="glass" hidden>
-      <div><b>Client Patience</b><strong id="tier"></strong><span id="clock"></span></div>
-      <div class="track"><span id="drain"></span><em></em></div>
-    </div>
     <div id="combatFeed"></div>
-    <div id="party" class="glass" hidden tabindex="0" aria-label="Party chat">
-      <b>Party chat</b>
-      <div></div>
-    </div>
     <header>
       <section class="glass">
         <img class="crest" alt="" src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2056'%3e%3cg%20stroke='%23231321'%20stroke-linejoin='round'%20stroke-width='2'%3e%3cpath%20fill='%23213665'%20d='M2%2037Q12%2030%2033%2030T62%2039L56%2047Q31%2057%208%2046Z'/%3e%3cpath%20fill='%235ba2dd'%20d='M2%2037Q10%2029%2033%2029T62%2039L52%2043%2026%2047%209%2042Z'/%3e%3cpath%20fill='%233055a8'%20d='M12%2036%2022%2012%2015%209%207%2012%2016%202%2036%205%2048%2018%2052%2036Q28%2044%2012%2036Z'/%3e%3cpath%20fill='%231d3268'%20d='M17%2026Q32%2032%2049%2024L53%2035Q33%2044%2013%2036Z'/%3e%3c/g%3e%3cpath%20fill='%23457cdb'%20d='M14%206%2022%208%2029%2013%2025%2024%2039%2014%2035%206%2017%203Z'/%3e%3cpath%20fill='%23ffd06a'%20d='M9%2012%2016%203%2032%205%2017%206ZM17%2024Q30%2030%2049%2023L50%2026Q30%2033%2016%2027ZM13%2033Q31%2041%2052%2032L52%2036Q33%2045%2012%2036ZM3%2036%2010%2041%2029%2046%2050%2042%2060%2037%2059%2041%2050%2045%2028%2049%209%2044%203%2040Z'/%3e%3cpath%20fill='%23ffe8a4'%20d='M6%2011h3v7H6Zm29%206%2010%2013-10%2014-11-14Z'/%3e%3cpath%20fill='%2331baff'%20d='m7%2015%204%206-4%207-4-7Zm28%206%206%209-6%2010-7-10Z'/%3e%3cpath%20fill='%23b8ffff'%20d='m35%2021-7%209%207%205ZM7%2015v8l-4-2Z'/%3e%3c/svg%3e" />
@@ -30,8 +21,7 @@
             <span id="pace"></span>
           </div>
           <div class="stats">
-            <span id="balance" hidden>Gold <b id="gold"></b></span><span id="objective">Alive</span><b id="alive"></b
-            ><span id="legacy"> Aggroed <b id="aggro"></b> Timer <b id="time"></b></span>
+            <span id="objective"></span><b id="alive"></b>
           </div>
         </div>
       </section>
@@ -52,23 +42,18 @@
     <footer>
       <div id="status"></div>
       <div id="channel" class="meter" hidden>
-        <div></div>
-        <span></span>
+        <i class="castIcon"></i><span></span>
       </div>
       <div id="hud" class="glass">
         <div id="resources">
           <div class="meter" id="health">
-            <div></div>
-            <em></em><span></span>
+            <span></span>
           </div>
           <div class="meter" id="mana">
-            <div></div>
             <span></span>
           </div>
         </div>
-        <div id="support"></div>
         <div id="skills"></div>
-        <div id="potions"></div>
       </div>
     </footer>
   </body>
